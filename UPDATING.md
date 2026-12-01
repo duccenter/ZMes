@@ -1,4 +1,4 @@
-> Bản hiện tại: **1.0.9** — Album ảnh, xem trước link và công cụ Zalo.
+> Bản hiện tại: **1.0.12** — Nâng cấp để có trải nghiệm tốt hơn.
 
 # Cập nhật ZMes
 
