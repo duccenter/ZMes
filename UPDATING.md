@@ -1,4 +1,4 @@
-> Bản hiện tại: **1.0.19** — Nâng cấp để có trải nghiệm tốt hơn.
+> Bản hiện tại: **1.0.20** — Nâng cấp để có trải nghiệm tốt hơn.
 
 # Cập nhật ZMes
 
