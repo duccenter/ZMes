@@ -4,12 +4,12 @@ Phần mềm Windows **miễn phí 100%**, được phát triển bởi **Ditico
 
 ## Tải và cài đặt
 
-- **Setup:** [ZMes-Setup-x64-1.0.27.exe](https://github.com/duccenter/ZMes/releases/download/v1.0.27/ZMes-Setup-x64-1.0.27.exe). Cài theo hướng dẫn, đọc và đồng ý điều khoản, chọn thư mục. Có shortcut, khởi động cùng Windows, thông báo và mục gỡ cài đặt.
-- **Portable:** [ZMes-Portable-x64-1.0.27.exe](https://github.com/duccenter/ZMes/releases/download/v1.0.27/ZMes-Portable-x64-1.0.27.exe). Chép một EXE sang máy Windows x64 và mở. EXE không tự mang theo dữ liệu hoặc phiên đăng nhập.
+- **Setup:** [ZMes-Setup-x64-1.0.28.exe](https://github.com/duccenter/ZMes/releases/download/v1.0.28/ZMes-Setup-x64-1.0.28.exe). Cài theo hướng dẫn, đọc và đồng ý điều khoản, chọn thư mục. Có shortcut, khởi động cùng Windows, thông báo và mục gỡ cài đặt.
+- **Portable:** [ZMes-Portable-x64-1.0.28.exe](https://github.com/duccenter/ZMes/releases/download/v1.0.28/ZMes-Portable-x64-1.0.28.exe). Chép một EXE sang máy Windows x64 và mở. EXE không tự mang theo dữ liệu hoặc phiên đăng nhập.
 
 Dữ liệu làm việc nằm riêng với thư mục chương trình; xem vị trí thực tế trong Cài đặt → Lưu trữ. Cài lại/cập nhật và gỡ cài đặt thông thường giữ dữ liệu. Key gắn phần cứng; sao lưu không tự chuyển key hoặc phiên đăng nhập sang máy mới.
 
-## Có gì mới trong 1.0.27
+## Có gì mới trong 1.0.28
 
 Nâng cấp để có trải nghiệm tốt hơn.
 
