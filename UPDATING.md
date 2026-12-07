@@ -1,11 +1,11 @@
-> Bản hiện tại: **1.0.29** — Nâng cấp để có trải nghiệm tốt hơn.
+> Bản hiện tại: **1.0.30** — Nâng cấp để có trải nghiệm tốt hơn.
 
 # Cập nhật ZMes
 
 Người dùng chỉ cần bấm **Cập nhật** trong ứng dụng. App tự chọn kênh đúng loại, kiểm tra thông tin phiên bản và chữ ký; chỉ tải/cài khi người dùng chủ động yêu cầu. Tác vụ đang bận hoặc lỗi lưu phiên sẽ chặn khởi động cập nhật để bảo vệ dữ liệu.
 
 - Portable dùng `latest.json` và gói Portable.
-- Setup dùng `setup-latest.json` và gói Setup; sau tải xong, ứng dụng đóng và mở wizard để hoàn tất nâng cấp. Giữ nguyên đường dẫn cài hiện có nếu không cần đổi.
+- Setup dùng `setup-latest.json` và gói Setup; từ 1.0.30, ứng dụng cài ngầm vào vị trí hiện có rồi tự mở lại. Lần cập nhật từ 1.0.29 vẫn có trình hướng dẫn. Windows có thể yêu cầu xác nhận quyền quản trị nếu ZMes được cài cho tất cả người dùng.
 - Gói sai chữ ký, sai SHA-256, thiếu byte hoặc nguồn lỗi không được chạy. Có thể thử lại khi kết nối ổn định.
 - Các bản 1.0.0/1.0.1 có lỗi updater cũ cần tải EXE mới thủ công một lần. Bản Setup được cung cấp từ 1.0.3.
 
